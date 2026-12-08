@@ -63,6 +63,7 @@ collections:
               - { name: "Lawn & Property Maintenance", href: /lawn-mowing.html }
               - { name: "Dryer Vent Cleaning", href: /dryer-vent-cleaning.html }
               - { name: "Real Estate Sign Services", href: /real-estate-signs.html }
+              - { name: "Junk Removal", href: /junk-removal.html }
 
           - &heroImage
             label: "Top Banner Background Photo"
@@ -124,6 +125,7 @@ collections:
                   - { label: "Bricks (hardscaping)", value: bricks }
                   - { label: "Air flow (dryer vents)", value: wind }
                   - { label: "Sign post (real estate)", value: sign }
+                  - { label: "Truck (junk removal)", value: truck }
                   - { label: "House", value: home }
                   - { label: "Calendar check (reliability)", value: calendar }
                   - { label: "Magnifying glass (detail)", value: search }
@@ -142,6 +144,7 @@ collections:
                   - { label: "Lawn & Property Maintenance page", value: lawn-mowing.html }
                   - { label: "Dryer Vent Cleaning page", value: dryer-vent-cleaning.html }
                   - { label: "Real Estate Sign Services page", value: real-estate-signs.html }
+                  - { label: "Junk Removal page", value: junk-removal.html }
                   - { label: "Garden Design page", value: garden-design.html }
                   - { label: "Sod Installation page", value: sod-installation.html }
                   - { label: "Excavation page", value: excavation.html }
